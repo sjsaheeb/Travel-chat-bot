@@ -1,0 +1,10 @@
+nltk
+scikit-learn
+numpy
+customtkinter
+pillow
+pyttsx3
+SpeechRecognition
+pyaudio
+rapidfuzz
+requests

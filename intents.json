@@ -1,0 +1,224 @@
+{
+  "intents": [
+
+    {
+      "tag": "greeting", 
+     
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good evening",
+        "greetings",
+        "hello there",
+        "hi bot",
+        "hey assistant",
+        "good afternoon"
+  
+      ],
+      "responses": [
+        "Hello! Welcome to Travel Assistant 🌍",
+        "Hi there! How can I help you today?",
+        "Greetings traveler ✈️"
+        
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "exit",
+        "quit",
+        "see you later",
+        "bye bot"
+      ],
+      "responses": [
+        "Goodbye! Have a safe journey ✈️",
+        "See you again traveler 🌍",
+        "Take care and travel safely!"
+      ]
+    },
+
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thank you",
+        "thanks",
+        "thanks a lot",
+        "thank you so much",
+        "appreciate it"
+      ],
+      "responses": [
+        "You're welcome 😊",
+        "Happy to help!",
+        "Anytime traveler 🌍"
+      ]
+    },
+
+    {
+      "tag": "help",
+      "patterns": [
+        "help",
+        "can you help me",
+        "what can you do",
+        "how can you help",
+        "support",
+        "need assistance"
+      ],
+      "responses": [
+        "I can help you find travel packages and bookings.",
+        "I can recommend travel destinations for you."
+      ]
+    },
+
+    {
+      "tag": "packages",
+      "patterns": [
+        "show packages",
+        "travel packages",
+        "available packages",
+        "show travel packages",
+        "trip packages",
+        "tour packages",
+        "what packages do you have",
+        "available trips",
+        "holiday packages",
+        "show me packages"
+      ],
+      "responses": [
+        "Here are our available travel packages."
+      ]
+    },
+
+    {
+      "tag": "booking",
+      "patterns": [
+        "book trip",
+        "book package",
+        "i want to book",
+        "make booking",
+        "reserve package",
+        "confirm booking",
+        "book holiday",
+        "booking"
+      ],
+      "responses": [
+        "Sure! Which destination would you like to book?"
+      ]
+    },
+
+    {
+      "tag": "price",
+      "patterns": [
+        "price",
+        "trip price",
+        "package price",
+        "how much",
+        "cost",
+        "how much does it cost",
+        "travel cost"
+      ],
+      "responses": [
+        "Our packages start from $500."
+      ]
+    },
+
+{
+  "tag": "recommendation",
+  "patterns": [
+    "recommend trips",
+    "cheap destinations",
+    "budget trips",
+    "luxury vacations",
+    "beach holidays",
+    "recommend travel packages"
+  ],
+  "responses": [
+    "Sure! I can recommend travel packages for you."
+  ]
+},
+
+{
+  "tag": "booking_history",
+  "patterns": [
+    "my bookings",
+    "show booking history",
+    "booking history",
+    "show my trips"
+  ],
+  "responses": [
+    "Here is your booking history."
+  ]
+},
+
+{
+  "tag": "cancel_booking",
+  "patterns": [
+    "cancel booking",
+    "delete booking",
+    "remove booking"
+  ],
+  "responses": [
+    "Which booking would you like to cancel?"
+  ]
+},
+
+{
+  "tag": "weather",
+  "patterns": [
+    "weather",
+    "weather in dubai",
+    "temperature",
+    "forecast",
+    "climate"
+  ],
+  "responses": [
+    "I can check weather information for you."
+  ]
+},
+
+{
+  "tag": "currency",
+  "patterns": [
+    "currency conversion",
+    "convert money",
+    "exchange rate",
+    "usd to lkr",
+    "currency"
+  ],
+  "responses": [
+    "I can convert currencies for you."
+  ]
+},
+
+{
+  "tag": "travel_tip",
+  "patterns": [
+    "travel tips",
+    "give me a travel tip",
+    "safety tips",
+    "travel advice"
+  ],
+  "responses": [
+    "Here is a travel tip for you."
+  ]
+},
+
+{
+  "tag": "maps",
+  "patterns": [
+    "map",
+    "google maps",
+    "show location",
+    "maps link"
+  ],
+  "responses": [
+    "I can provide a Google Maps link."
+  ]
+}
+  ]
+}
